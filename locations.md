@@ -15,6 +15,8 @@
 
 Лагерь
 ![img](https://raw.githubusercontent.com/Tand-Anthros/world21-operation-bungling/main/public/backgrounds/Camp.png)
+- пока что нет описания
 
 Авонпост<p/>
 ![img](https://raw.githubusercontent.com/Tand-Anthros/world21-operation-bungling/main/public/backgrounds/Outpost.png)
+- пока что нет описания
