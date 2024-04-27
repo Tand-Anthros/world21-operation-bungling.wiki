@@ -1,4 +1,4 @@
 здесь перечисленны все персонажи и необходимая информация
 
 это сайнгл:
-![..](../blob/public/Saingle.jpg)
+![..](../blob/main/public/characters/Saingle.jpg)
