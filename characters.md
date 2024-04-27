@@ -1,9 +1,6 @@
 здесь перечисленны все персонажи и необходимая информация
 
-<p>это сайнгл:</p>
-<img src="https://raw.githubusercontent.com/Tand-Anthros/world21-operation-bungling/main/public/characters/Saingle.jpg" height="100vw">
-
-<div style="display: flex;">
+<div direction="row" style="display: flex;">
   <div style="flex: 50%;">
     <p>это сайнгл:</p>
     <img src="https://raw.githubusercontent.com/Tand-Anthros/world21-operation-bungling/main/public/characters/Saingle.jpg" height="100vw">
