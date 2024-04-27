@@ -16,5 +16,5 @@
 Лагерь
 ![img](https://raw.githubusercontent.com/Tand-Anthros/world21-operation-bungling/main/public/backgrounds/Camp.png)
 
-Авонпост</br>
+Авонпост
 ![img](https://raw.githubusercontent.com/Tand-Anthros/world21-operation-bungling/main/public/backgrounds/Outpost.png)
