@@ -20,9 +20,11 @@
 - `npm --version` и `node --version` (для просмотра текущих версий npm и node)
 
 после нам требуется инициализировать проект (следуйте инструкции в консоли), а так же параллельно установим зависимости:
-- `cd "путь_к_вашему_проекту"` (переход в директорию вашего проекта)
+- `cd "папка_где_будет_распологатся_проект"` (переход в директорию вашего проекта)
 - `npx create-next-app@latest` (создание нового приложения Next.js с использованием последней версии)
-- `npm i @chakra-ui/react @emotion/react @emotion/styled framer-motion` (установка Chakra UI для стилизации и Framer Motion для анимации)
+- `cd "имя_проекта_из_npx"`
+- `npm init`
+- `npm install @chakra-ui/react @emotion/react @emotion/styled framer-motion` (установка Chakra UI для стилизации и Framer Motion для анимации)
 
 теперь последний шаг, запустите ваше приложение!
 - `npm run dev`
