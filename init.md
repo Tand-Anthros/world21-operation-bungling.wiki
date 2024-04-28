@@ -1,8 +1,8 @@
 [< назад к вики](../wiki)
 
-нам нужен nvm для нашей системы. для windows можно скачать приложение nvm или но очень советую установить ubuntu wsl там nvm есть из коробки
+нам нужен nvm для нашей системы. для windows можно скачать приложение nvm или ubuntu wsl очень советую установить, так как вся разработка ведется на линукс
 - [приложение nvm для windows](https://github.com/coreybutler/nvm-windows/releases)
-- ubuntu wsl можно установить в microsoft store
+- или ubuntu wsl можно установить в microsoft store
 
 и если у вас linux (или wsl на windows) он ставится командами
 - `wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash`
