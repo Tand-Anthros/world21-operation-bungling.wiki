@@ -1,7 +1,15 @@
 [< назад к вики](../wiki)
 
+нам нужен nvm для нашей системы. для windows можно скачать приложение nvm или но очень советую установить ubuntu wsl там nvm есть из коробки
+- [приложение nvm для windows](https://github.com/coreybutler/nvm-windows/releases)
+- ubuntu wsl можно установить в microsoft store
+
+и если у вас linux (или wsl на windows) он ставится командами
+- `wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash`
+- `source ~/.bashrc`
+- `cd /mnt/c` для тех кто использует wsl то перейти в корень жесткого диска можно этой командой
+
 разработка будет на данный момент исключительно с использование nodejs + chakra-ui. что бы установить node используйте nvm:
-- [nvm для windows](https://github.com/coreybutler/nvm-windows/releases)
 - `nvm install 18` (для установки последней 18 вресии nvm)
 - `nvm ls` (для просмотра текущих установленных версий)
 - `nvm alias default 18` (для установки версии как стандартной)
