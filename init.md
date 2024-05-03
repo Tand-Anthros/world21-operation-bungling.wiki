@@ -25,6 +25,7 @@
 - `cd "имя_проекта_из_npx"`
 - `npm init`
 - `npm install @chakra-ui/react @emotion/react @emotion/styled framer-motion` (установка Chakra UI для стилизации и Framer Motion для анимации)
+- 'npm ci' (если запускаете скачанный репозиторий впервые)
 
 теперь последний шаг, запустите ваше приложение!
 - `npm run dev`
