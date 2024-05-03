@@ -35,3 +35,10 @@
 
 помимо этого нам нужно где то хостить и смотреть на то как работает игра. для этого tandy разработал систему с github pages. это конечно несколько медленее чем работать с установленным репозиторием но не требует не каких знаний языков программирования для внесенения изменений
 ... (опишу нюансы позже)
+
+дополнительные полезные ссылки:
+- [chakra-themes](https://v2.chakra-ui.com/docs/styled-system/theme)
+- [color-picker](https://www.w3schools.com/colors/colors_picker.asp)
+- [deploy-gh-pages](https://www.freecodecamp.org/news/how-to-deploy-next-js-app-to-github-pages/)
+- [material-disign](https://m3.material.io/styles/color/system/overview)
+- [site-host-with-db](https://vercel.com/)
