@@ -42,3 +42,4 @@
 - [deploy-gh-pages](https://www.freecodecamp.org/news/how-to-deploy-next-js-app-to-github-pages/)
 - [material-disign](https://m3.material.io/styles/color/system/overview)
 - [site-host-with-db](https://vercel.com/)
+- [конструктор chakra](https://openchakra.app/)
